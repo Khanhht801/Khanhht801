@@ -17,7 +17,8 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-khanhht.tech-007BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khanhht.tech)
 [![CV](https://img.shields.io/badge/Tải%20CV-PDF-292524?style=for-the-badge&logo=readme&logoColor=white)](https://khanhht.tech/CV%20-%20Ho%C3%A0ng%20Thanh%20Kh%C3%A1nh%20-%20Fullstack.pdf)
-[![Email](https://img.shields.io/badge/Email-Liên%20hệ-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thanhkhanhhoang801@gmail.com)
+[![Liên hệ](https://img.shields.io/badge/Liên%20hệ-0345%20184%20458-007BFF?style=for-the-badge)](#dien-thoai)
+[![Email](https://img.shields.io/badge/Email-Gửi%20thư-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thanhkhanhhoang801@gmail.com)
 [![Facebook](https://img.shields.io/badge/Facebook-Khanhht-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1HztyqBM2J/)
 
 <p>
@@ -94,13 +95,16 @@ Mình thích biến một yêu cầu mơ hồ thành sản phẩm dễ dùng: **
 </table>
 </div>
 
+- **[DreamTrip](https://dreamtrip.khanhht.tech/)** — Khám phá Việt Nam qua bộ sưu tập điểm đến, tìm kiếm hành trình và lịch trình theo ngày. Vai trò **Frontend Developer** · React · TypeScript · Tailwind CSS · Motion. [Xem chi tiết](https://khanhht.tech/projects/dreamtrip/).
+- **[Website nội dung & tuyển sinh](https://khanhht.tech/projects/noi-dung-tuyen-sinh/)** — Quản lý nội dung khóa học, thiết kế ấn phẩm và đồng bộ Website, Fanpage, Zalo OA, Google Maps tại Xứ Lạng Education. Vai trò **Web Content & Operations** · Website CMS · SEO · Canva · công cụ AI.
+
 ## 🗺️ Hành trình
 
 | Thời gian | Vị trí | Điểm nhấn |
 | :---: | --- | --- |
-| **2025 → nay** | 💼 Nhân viên Văn phòng & Quản lý Website<br /><sub>Công ty TNHH MTV Xứ Lạng Education</sub> | Cập nhật nội dung website và kênh online · thiết kế ấn phẩm bằng Canva và công cụ AI · chăm sóc khách hàng · hỗ trợ vận hành |
+| **T9/2024 → hiện tại** | 🎓 Tin học ứng dụng<br /><sub>Trường Cao đẳng Lạng Sơn</sub> | GPA 3.7/4.0 · định hướng tốt nghiệp loại Giỏi · học bổng 3 học kỳ liên tiếp |
+| **T8/2025 → hiện tại** | 💼 Nhân viên Văn phòng & Quản lý Website<br /><sub>Công ty TNHH MTV Xứ Lạng Education</sub> | Cập nhật nội dung website và kênh online · thiết kế ấn phẩm bằng Canva và công cụ AI · chăm sóc khách hàng · hỗ trợ vận hành |
 | **2026** | 🧪 FutureLearn — Dự án học thuật<br /><sub>Khoa Điện & CNTT · Cao đẳng Lạng Sơn</sub> | Vai trò Fullstack Developer · thiết kế lộ trình học theo từng chặng cho trẻ nhỏ |
-| **2024 → nay** | 🎓 Tin học ứng dụng<br /><sub>Trường Cao đẳng Lạng Sơn</sub> | GPA 3.7/4.0 · định hướng tốt nghiệp loại Giỏi · học bổng 3 học kỳ liên tiếp |
 
 ## 🧭 Quy trình làm việc
 
@@ -118,7 +122,23 @@ Mình thích biến một yêu cầu mơ hồ thành sản phẩm dễ dùng: **
 
 *Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc cần trao đổi về dự án web?*
 
-<a href="mailto:thanhkhanhhoang801@gmail.com"><strong>Gửi email cho Hoàng Thanh Khánh →</strong></a>
+<a href="#dien-thoai"><strong>Liên hệ qua số 0345 184 458 →</strong></a>
+
+<a href="mailto:thanhkhanhhoang801@gmail.com">Gửi email cho Hoàng Thanh Khánh</a>
+
+</div>
+
+<a id="dien-thoai"></a>
+
+**Điện thoại / Zalo: 0345 184 458**
+
+Bấm biểu tượng sao chép ở góc phải khung bên dưới để sao chép số điện thoại:
+
+```text
+0345184458
+```
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,50:3B9BFF,100:007BFF&height=120&section=footer" alt="" width="100%" />
 
